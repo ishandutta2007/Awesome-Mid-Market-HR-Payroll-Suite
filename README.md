@@ -57,7 +57,7 @@ The global HR and payroll compliance software market is valued at approximately 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Odoo (`odoo/odoo`)](https://github.com/odoo/odoo)** [![Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP and HCM suite uniting recruitment, employee directory, timesheets, attendance, appraisals, expenses, and localized batch payroll rules.
